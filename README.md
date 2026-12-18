@@ -8,7 +8,7 @@
 
 Click a muscle on the body map and get exercises with step-by-step technique. Build a workout plan, tick off sets, keep a training log and use fitness calculators. The UI is in Russian.
 
-**Live demo:** `https://<your-username>.github.io/<repo-name>/` (see [Deploy](#deploy))
+**Live demo:** https://tmrlno.github.io/workhard/
 
 ![Home: interactive body map](docs/screenshot-home.png)
 
