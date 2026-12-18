@@ -365,3 +365,4 @@ table.table { width: 100%; border-collapse: collapse; font-size: 14px; }
 .site-header :focus-visible, .site-footer :focus-visible { outline-color: #fff; }
 .btn-ghost:hover { border-color: var(--brand); color: var(--brand); }
 .site-nav a.active .badge { background: var(--brand); color: #fff; }
+.site-nav a[hidden] { display: none; }

@@ -455,8 +455,9 @@
     const mode = query.get("mode") === "register" ? "register" : "login";
     let body;
     if (!Store.apiAvailable) {
-      body = `<div class="notice warn">Сервер сейчас недоступен — сайт работает в автономном режиме: план и история хранятся в этом браузере.<br><br>
-        Чтобы включить аккаунты и синхронизацию, запустите бэкенд (<code>uvicorn app.main:app</code>, см. README) или укажите адрес API в <code>assets/js/config.js</code>.</div>`;
+      body = `<div class="panel form" style="text-align:center"><h2 style="font-size:22px">Регистрация не нужна</h2>
+        <p class="muted">Всё работает без аккаунта: план тренировки и история сохраняются в этом браузере.</p>
+        <a class="btn btn-primary" href="#/workout">Моя тренировка</a></div>`;
     } else if (Store.user) {
       const u = Store.user;
       body = `<div class="panel form"><span class="result-label">Вы вошли как</span>
@@ -551,9 +552,10 @@
     badge.textContent = n; badge.hidden = !n;
     const acc = $("#nav-account");
     acc.textContent = Store.user ? Store.user.name : "Войти";
+    acc.hidden = !Store.apiAvailable && !Store.user;
     const st = $("#api-status");
     st.className = "api-status " + (Store.apiAvailable ? "on" : "off");
-    st.querySelector("span").textContent = Store.apiAvailable ? "Сервер онлайн: аккаунты и синхронизация" : "Автономный режим: данные в браузере";
+    st.querySelector("span").textContent = Store.apiAvailable ? "Сервер онлайн: аккаунты и синхронизация" : "Данные сохраняются в браузере";
   }
 
   // "В тренировку" buttons anywhere on the page
