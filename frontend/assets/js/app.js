@@ -573,7 +573,10 @@
     const open = $("#site-nav").classList.toggle("open");
     e.currentTarget.setAttribute("aria-expanded", open);
   });
-  $("#year").textContent = new Date().getFullYear();
+  const year = $("#year");
+  if (year) {
+      year.textContent = "2023";
+  }
 
   window.addEventListener("hashchange", render);
   Store.onChange(() => {
