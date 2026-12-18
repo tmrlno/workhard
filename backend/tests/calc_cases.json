@@ -1,0 +1,1666 @@
+{
+ "bmi": [
+  {
+   "input": {
+    "weight": 75,
+    "height": 178
+   },
+   "output": {
+    "bmi": 23.7,
+    "category": "Норма",
+    "note": "Поддерживайте текущий режим",
+    "level": 2,
+    "healthyMin": 58.6,
+    "healthyMax": 78.9
+   }
+  },
+  {
+   "input": {
+    "weight": 50,
+    "height": 170
+   },
+   "output": {
+    "bmi": 17.3,
+    "category": "Недостаточная масса",
+    "note": "Стоит обсудить питание со специалистом",
+    "level": 1,
+    "healthyMin": 53.5,
+    "healthyMax": 72
+   }
+  },
+  {
+   "input": {
+    "weight": 120,
+    "height": 180
+   },
+   "output": {
+    "bmi": 37,
+    "category": "Ожирение II степени",
+    "note": "Рекомендуется консультация специалиста",
+    "level": 5,
+    "healthyMin": 59.9,
+    "healthyMax": 80.7
+   }
+  },
+  {
+   "input": {
+    "weight": 95.5,
+    "height": 165
+   },
+   "output": {
+    "bmi": 35.1,
+    "category": "Ожирение II степени",
+    "note": "Рекомендуется консультация специалиста",
+    "level": 5,
+    "healthyMin": 50.4,
+    "healthyMax": 67.8
+   }
+  },
+  {
+   "input": {
+    "weight": 30,
+    "height": 230
+   },
+   "output": {
+    "bmi": 5.7,
+    "category": "Выраженный дефицит массы",
+    "note": "Нужна консультация врача",
+    "level": 0,
+    "healthyMin": 97.9,
+    "healthyMax": 131.7
+   }
+  },
+  {
+   "input": {
+    "weight": 300,
+    "height": 120
+   },
+   "output": {
+    "bmi": 208.3,
+    "category": "Ожирение III степени",
+    "note": "Нужна консультация врача",
+    "level": 6,
+    "healthyMin": 26.6,
+    "healthyMax": 35.9
+   }
+  },
+  {
+   "input": {
+    "weight": 61,
+    "height": 160
+   },
+   "output": {
+    "bmi": 23.8,
+    "category": "Норма",
+    "note": "Поддерживайте текущий режим",
+    "level": 2,
+    "healthyMin": 47.4,
+    "healthyMax": 63.7
+   }
+  }
+ ],
+ "calories": [
+  {
+   "input": {
+    "sex": "male",
+    "age": 28,
+    "height": 178,
+    "weight": 75,
+    "activity": 1.2,
+    "goal": "lose"
+   },
+   "output": {
+    "bmr": 1728,
+    "maintenance": 2070,
+    "target": 1760,
+    "goal": "lose",
+    "macros": {
+     "protein": 150,
+     "fat": 68,
+     "carbs": 137
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 28,
+    "height": 178,
+    "weight": 75,
+    "activity": 1.2,
+    "goal": "keep"
+   },
+   "output": {
+    "bmr": 1728,
+    "maintenance": 2070,
+    "target": 2070,
+    "goal": "keep",
+    "macros": {
+     "protein": 120,
+     "fat": 68,
+     "carbs": 245
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 28,
+    "height": 178,
+    "weight": 75,
+    "activity": 1.2,
+    "goal": "gain"
+   },
+   "output": {
+    "bmr": 1728,
+    "maintenance": 2070,
+    "target": 2280,
+    "goal": "gain",
+    "macros": {
+     "protein": 135,
+     "fat": 68,
+     "carbs": 282
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 28,
+    "height": 178,
+    "weight": 75,
+    "activity": 1.55,
+    "goal": "lose"
+   },
+   "output": {
+    "bmr": 1728,
+    "maintenance": 2680,
+    "target": 2280,
+    "goal": "lose",
+    "macros": {
+     "protein": 150,
+     "fat": 68,
+     "carbs": 267
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 28,
+    "height": 178,
+    "weight": 75,
+    "activity": 1.55,
+    "goal": "keep"
+   },
+   "output": {
+    "bmr": 1728,
+    "maintenance": 2680,
+    "target": 2680,
+    "goal": "keep",
+    "macros": {
+     "protein": 120,
+     "fat": 68,
+     "carbs": 397
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 28,
+    "height": 178,
+    "weight": 75,
+    "activity": 1.55,
+    "goal": "gain"
+   },
+   "output": {
+    "bmr": 1728,
+    "maintenance": 2680,
+    "target": 2950,
+    "goal": "gain",
+    "macros": {
+     "protein": 135,
+     "fat": 68,
+     "carbs": 450
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 28,
+    "height": 178,
+    "weight": 75,
+    "activity": 1.9,
+    "goal": "lose"
+   },
+   "output": {
+    "bmr": 1728,
+    "maintenance": 3280,
+    "target": 2790,
+    "goal": "lose",
+    "macros": {
+     "protein": 150,
+     "fat": 68,
+     "carbs": 395
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 28,
+    "height": 178,
+    "weight": 75,
+    "activity": 1.9,
+    "goal": "keep"
+   },
+   "output": {
+    "bmr": 1728,
+    "maintenance": 3280,
+    "target": 3280,
+    "goal": "keep",
+    "macros": {
+     "protein": 120,
+     "fat": 68,
+     "carbs": 547
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 28,
+    "height": 178,
+    "weight": 75,
+    "activity": 1.9,
+    "goal": "gain"
+   },
+   "output": {
+    "bmr": 1728,
+    "maintenance": 3280,
+    "target": 3610,
+    "goal": "gain",
+    "macros": {
+     "protein": 135,
+     "fat": 68,
+     "carbs": 615
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 45,
+    "height": 165,
+    "weight": 62.5,
+    "activity": 1.2,
+    "goal": "lose"
+   },
+   "output": {
+    "bmr": 1436,
+    "maintenance": 1720,
+    "target": 1460,
+    "goal": "lose",
+    "macros": {
+     "protein": 125,
+     "fat": 56,
+     "carbs": 114
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 45,
+    "height": 165,
+    "weight": 62.5,
+    "activity": 1.2,
+    "goal": "keep"
+   },
+   "output": {
+    "bmr": 1436,
+    "maintenance": 1720,
+    "target": 1720,
+    "goal": "keep",
+    "macros": {
+     "protein": 100,
+     "fat": 56,
+     "carbs": 204
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 45,
+    "height": 165,
+    "weight": 62.5,
+    "activity": 1.2,
+    "goal": "gain"
+   },
+   "output": {
+    "bmr": 1436,
+    "maintenance": 1720,
+    "target": 1900,
+    "goal": "gain",
+    "macros": {
+     "protein": 113,
+     "fat": 56,
+     "carbs": 236
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 45,
+    "height": 165,
+    "weight": 62.5,
+    "activity": 1.55,
+    "goal": "lose"
+   },
+   "output": {
+    "bmr": 1436,
+    "maintenance": 2230,
+    "target": 1890,
+    "goal": "lose",
+    "macros": {
+     "protein": 125,
+     "fat": 56,
+     "carbs": 222
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 45,
+    "height": 165,
+    "weight": 62.5,
+    "activity": 1.55,
+    "goal": "keep"
+   },
+   "output": {
+    "bmr": 1436,
+    "maintenance": 2230,
+    "target": 2230,
+    "goal": "keep",
+    "macros": {
+     "protein": 100,
+     "fat": 56,
+     "carbs": 332
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 45,
+    "height": 165,
+    "weight": 62.5,
+    "activity": 1.55,
+    "goal": "gain"
+   },
+   "output": {
+    "bmr": 1436,
+    "maintenance": 2230,
+    "target": 2450,
+    "goal": "gain",
+    "macros": {
+     "protein": 113,
+     "fat": 56,
+     "carbs": 374
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 45,
+    "height": 165,
+    "weight": 62.5,
+    "activity": 1.9,
+    "goal": "lose"
+   },
+   "output": {
+    "bmr": 1436,
+    "maintenance": 2730,
+    "target": 2320,
+    "goal": "lose",
+    "macros": {
+     "protein": 125,
+     "fat": 56,
+     "carbs": 329
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 45,
+    "height": 165,
+    "weight": 62.5,
+    "activity": 1.9,
+    "goal": "keep"
+   },
+   "output": {
+    "bmr": 1436,
+    "maintenance": 2730,
+    "target": 2730,
+    "goal": "keep",
+    "macros": {
+     "protein": 100,
+     "fat": 56,
+     "carbs": 457
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 45,
+    "height": 165,
+    "weight": 62.5,
+    "activity": 1.9,
+    "goal": "gain"
+   },
+   "output": {
+    "bmr": 1436,
+    "maintenance": 2730,
+    "target": 3000,
+    "goal": "gain",
+    "macros": {
+     "protein": 113,
+     "fat": 56,
+     "carbs": 511
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 19,
+    "height": 190,
+    "weight": 95,
+    "activity": 1.2,
+    "goal": "lose"
+   },
+   "output": {
+    "bmr": 2048,
+    "maintenance": 2460,
+    "target": 2090,
+    "goal": "lose",
+    "macros": {
+     "protein": 190,
+     "fat": 86,
+     "carbs": 139
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 19,
+    "height": 190,
+    "weight": 95,
+    "activity": 1.2,
+    "goal": "keep"
+   },
+   "output": {
+    "bmr": 2048,
+    "maintenance": 2460,
+    "target": 2460,
+    "goal": "keep",
+    "macros": {
+     "protein": 152,
+     "fat": 86,
+     "carbs": 270
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 19,
+    "height": 190,
+    "weight": 95,
+    "activity": 1.2,
+    "goal": "gain"
+   },
+   "output": {
+    "bmr": 2048,
+    "maintenance": 2460,
+    "target": 2700,
+    "goal": "gain",
+    "macros": {
+     "protein": 171,
+     "fat": 86,
+     "carbs": 311
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 19,
+    "height": 190,
+    "weight": 95,
+    "activity": 1.55,
+    "goal": "lose"
+   },
+   "output": {
+    "bmr": 2048,
+    "maintenance": 3170,
+    "target": 2700,
+    "goal": "lose",
+    "macros": {
+     "protein": 190,
+     "fat": 86,
+     "carbs": 292
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 19,
+    "height": 190,
+    "weight": 95,
+    "activity": 1.55,
+    "goal": "keep"
+   },
+   "output": {
+    "bmr": 2048,
+    "maintenance": 3170,
+    "target": 3170,
+    "goal": "keep",
+    "macros": {
+     "protein": 152,
+     "fat": 86,
+     "carbs": 447
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 19,
+    "height": 190,
+    "weight": 95,
+    "activity": 1.55,
+    "goal": "gain"
+   },
+   "output": {
+    "bmr": 2048,
+    "maintenance": 3170,
+    "target": 3490,
+    "goal": "gain",
+    "macros": {
+     "protein": 171,
+     "fat": 86,
+     "carbs": 508
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 19,
+    "height": 190,
+    "weight": 95,
+    "activity": 1.9,
+    "goal": "lose"
+   },
+   "output": {
+    "bmr": 2048,
+    "maintenance": 3890,
+    "target": 3310,
+    "goal": "lose",
+    "macros": {
+     "protein": 190,
+     "fat": 86,
+     "carbs": 444
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 19,
+    "height": 190,
+    "weight": 95,
+    "activity": 1.9,
+    "goal": "keep"
+   },
+   "output": {
+    "bmr": 2048,
+    "maintenance": 3890,
+    "target": 3890,
+    "goal": "keep",
+    "macros": {
+     "protein": 152,
+     "fat": 86,
+     "carbs": 627
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 19,
+    "height": 190,
+    "weight": 95,
+    "activity": 1.9,
+    "goal": "gain"
+   },
+   "output": {
+    "bmr": 2048,
+    "maintenance": 3890,
+    "target": 4280,
+    "goal": "gain",
+    "macros": {
+     "protein": 171,
+     "fat": 86,
+     "carbs": 706
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 70,
+    "height": 155,
+    "weight": 48,
+    "activity": 1.2,
+    "goal": "lose"
+   },
+   "output": {
+    "bmr": 1104,
+    "maintenance": 1320,
+    "target": 1130,
+    "goal": "lose",
+    "macros": {
+     "protein": 96,
+     "fat": 43,
+     "carbs": 90
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 70,
+    "height": 155,
+    "weight": 48,
+    "activity": 1.2,
+    "goal": "keep"
+   },
+   "output": {
+    "bmr": 1104,
+    "maintenance": 1320,
+    "target": 1320,
+    "goal": "keep",
+    "macros": {
+     "protein": 77,
+     "fat": 43,
+     "carbs": 156
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 70,
+    "height": 155,
+    "weight": 48,
+    "activity": 1.2,
+    "goal": "gain"
+   },
+   "output": {
+    "bmr": 1104,
+    "maintenance": 1320,
+    "target": 1460,
+    "goal": "gain",
+    "macros": {
+     "protein": 86,
+     "fat": 43,
+     "carbs": 182
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 70,
+    "height": 155,
+    "weight": 48,
+    "activity": 1.55,
+    "goal": "lose"
+   },
+   "output": {
+    "bmr": 1104,
+    "maintenance": 1710,
+    "target": 1450,
+    "goal": "lose",
+    "macros": {
+     "protein": 96,
+     "fat": 43,
+     "carbs": 170
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 70,
+    "height": 155,
+    "weight": 48,
+    "activity": 1.55,
+    "goal": "keep"
+   },
+   "output": {
+    "bmr": 1104,
+    "maintenance": 1710,
+    "target": 1710,
+    "goal": "keep",
+    "macros": {
+     "protein": 77,
+     "fat": 43,
+     "carbs": 254
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 70,
+    "height": 155,
+    "weight": 48,
+    "activity": 1.55,
+    "goal": "gain"
+   },
+   "output": {
+    "bmr": 1104,
+    "maintenance": 1710,
+    "target": 1880,
+    "goal": "gain",
+    "macros": {
+     "protein": 86,
+     "fat": 43,
+     "carbs": 287
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 70,
+    "height": 155,
+    "weight": 48,
+    "activity": 1.9,
+    "goal": "lose"
+   },
+   "output": {
+    "bmr": 1104,
+    "maintenance": 2100,
+    "target": 1780,
+    "goal": "lose",
+    "macros": {
+     "protein": 96,
+     "fat": 43,
+     "carbs": 252
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 70,
+    "height": 155,
+    "weight": 48,
+    "activity": 1.9,
+    "goal": "keep"
+   },
+   "output": {
+    "bmr": 1104,
+    "maintenance": 2100,
+    "target": 2100,
+    "goal": "keep",
+    "macros": {
+     "protein": 77,
+     "fat": 43,
+     "carbs": 351
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 70,
+    "height": 155,
+    "weight": 48,
+    "activity": 1.9,
+    "goal": "gain"
+   },
+   "output": {
+    "bmr": 1104,
+    "maintenance": 2100,
+    "target": 2310,
+    "goal": "gain",
+    "macros": {
+     "protein": 86,
+     "fat": 43,
+     "carbs": 395
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 28,
+    "height": 178,
+    "weight": 75,
+    "activity": 1.2,
+    "goal": "lose"
+   },
+   "output": {
+    "bmr": 1562,
+    "maintenance": 1870,
+    "target": 1590,
+    "goal": "lose",
+    "macros": {
+     "protein": 150,
+     "fat": 68,
+     "carbs": 95
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 28,
+    "height": 178,
+    "weight": 75,
+    "activity": 1.2,
+    "goal": "keep"
+   },
+   "output": {
+    "bmr": 1562,
+    "maintenance": 1870,
+    "target": 1870,
+    "goal": "keep",
+    "macros": {
+     "protein": 120,
+     "fat": 68,
+     "carbs": 195
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 28,
+    "height": 178,
+    "weight": 75,
+    "activity": 1.2,
+    "goal": "gain"
+   },
+   "output": {
+    "bmr": 1562,
+    "maintenance": 1870,
+    "target": 2060,
+    "goal": "gain",
+    "macros": {
+     "protein": 135,
+     "fat": 68,
+     "carbs": 227
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 28,
+    "height": 178,
+    "weight": 75,
+    "activity": 1.55,
+    "goal": "lose"
+   },
+   "output": {
+    "bmr": 1562,
+    "maintenance": 2420,
+    "target": 2060,
+    "goal": "lose",
+    "macros": {
+     "protein": 150,
+     "fat": 68,
+     "carbs": 212
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 28,
+    "height": 178,
+    "weight": 75,
+    "activity": 1.55,
+    "goal": "keep"
+   },
+   "output": {
+    "bmr": 1562,
+    "maintenance": 2420,
+    "target": 2420,
+    "goal": "keep",
+    "macros": {
+     "protein": 120,
+     "fat": 68,
+     "carbs": 332
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 28,
+    "height": 178,
+    "weight": 75,
+    "activity": 1.55,
+    "goal": "gain"
+   },
+   "output": {
+    "bmr": 1562,
+    "maintenance": 2420,
+    "target": 2660,
+    "goal": "gain",
+    "macros": {
+     "protein": 135,
+     "fat": 68,
+     "carbs": 377
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 28,
+    "height": 178,
+    "weight": 75,
+    "activity": 1.9,
+    "goal": "lose"
+   },
+   "output": {
+    "bmr": 1562,
+    "maintenance": 2970,
+    "target": 2520,
+    "goal": "lose",
+    "macros": {
+     "protein": 150,
+     "fat": 68,
+     "carbs": 327
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 28,
+    "height": 178,
+    "weight": 75,
+    "activity": 1.9,
+    "goal": "keep"
+   },
+   "output": {
+    "bmr": 1562,
+    "maintenance": 2970,
+    "target": 2970,
+    "goal": "keep",
+    "macros": {
+     "protein": 120,
+     "fat": 68,
+     "carbs": 470
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 28,
+    "height": 178,
+    "weight": 75,
+    "activity": 1.9,
+    "goal": "gain"
+   },
+   "output": {
+    "bmr": 1562,
+    "maintenance": 2970,
+    "target": 3260,
+    "goal": "gain",
+    "macros": {
+     "protein": 135,
+     "fat": 68,
+     "carbs": 527
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 45,
+    "height": 165,
+    "weight": 62.5,
+    "activity": 1.2,
+    "goal": "lose"
+   },
+   "output": {
+    "bmr": 1270,
+    "maintenance": 1520,
+    "target": 1300,
+    "goal": "lose",
+    "macros": {
+     "protein": 125,
+     "fat": 56,
+     "carbs": 74
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 45,
+    "height": 165,
+    "weight": 62.5,
+    "activity": 1.2,
+    "goal": "keep"
+   },
+   "output": {
+    "bmr": 1270,
+    "maintenance": 1520,
+    "target": 1520,
+    "goal": "keep",
+    "macros": {
+     "protein": 100,
+     "fat": 56,
+     "carbs": 154
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 45,
+    "height": 165,
+    "weight": 62.5,
+    "activity": 1.2,
+    "goal": "gain"
+   },
+   "output": {
+    "bmr": 1270,
+    "maintenance": 1520,
+    "target": 1680,
+    "goal": "gain",
+    "macros": {
+     "protein": 113,
+     "fat": 56,
+     "carbs": 181
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 45,
+    "height": 165,
+    "weight": 62.5,
+    "activity": 1.55,
+    "goal": "lose"
+   },
+   "output": {
+    "bmr": 1270,
+    "maintenance": 1970,
+    "target": 1670,
+    "goal": "lose",
+    "macros": {
+     "protein": 125,
+     "fat": 56,
+     "carbs": 167
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 45,
+    "height": 165,
+    "weight": 62.5,
+    "activity": 1.55,
+    "goal": "keep"
+   },
+   "output": {
+    "bmr": 1270,
+    "maintenance": 1970,
+    "target": 1970,
+    "goal": "keep",
+    "macros": {
+     "protein": 100,
+     "fat": 56,
+     "carbs": 267
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 45,
+    "height": 165,
+    "weight": 62.5,
+    "activity": 1.55,
+    "goal": "gain"
+   },
+   "output": {
+    "bmr": 1270,
+    "maintenance": 1970,
+    "target": 2170,
+    "goal": "gain",
+    "macros": {
+     "protein": 113,
+     "fat": 56,
+     "carbs": 304
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 45,
+    "height": 165,
+    "weight": 62.5,
+    "activity": 1.9,
+    "goal": "lose"
+   },
+   "output": {
+    "bmr": 1270,
+    "maintenance": 2410,
+    "target": 2050,
+    "goal": "lose",
+    "macros": {
+     "protein": 125,
+     "fat": 56,
+     "carbs": 262
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 45,
+    "height": 165,
+    "weight": 62.5,
+    "activity": 1.9,
+    "goal": "keep"
+   },
+   "output": {
+    "bmr": 1270,
+    "maintenance": 2410,
+    "target": 2410,
+    "goal": "keep",
+    "macros": {
+     "protein": 100,
+     "fat": 56,
+     "carbs": 377
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 45,
+    "height": 165,
+    "weight": 62.5,
+    "activity": 1.9,
+    "goal": "gain"
+   },
+   "output": {
+    "bmr": 1270,
+    "maintenance": 2410,
+    "target": 2650,
+    "goal": "gain",
+    "macros": {
+     "protein": 113,
+     "fat": 56,
+     "carbs": 424
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 19,
+    "height": 190,
+    "weight": 95,
+    "activity": 1.2,
+    "goal": "lose"
+   },
+   "output": {
+    "bmr": 1882,
+    "maintenance": 2260,
+    "target": 1920,
+    "goal": "lose",
+    "macros": {
+     "protein": 190,
+     "fat": 86,
+     "carbs": 97
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 19,
+    "height": 190,
+    "weight": 95,
+    "activity": 1.2,
+    "goal": "keep"
+   },
+   "output": {
+    "bmr": 1882,
+    "maintenance": 2260,
+    "target": 2260,
+    "goal": "keep",
+    "macros": {
+     "protein": 152,
+     "fat": 86,
+     "carbs": 220
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 19,
+    "height": 190,
+    "weight": 95,
+    "activity": 1.2,
+    "goal": "gain"
+   },
+   "output": {
+    "bmr": 1882,
+    "maintenance": 2260,
+    "target": 2480,
+    "goal": "gain",
+    "macros": {
+     "protein": 171,
+     "fat": 86,
+     "carbs": 256
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 19,
+    "height": 190,
+    "weight": 95,
+    "activity": 1.55,
+    "goal": "lose"
+   },
+   "output": {
+    "bmr": 1882,
+    "maintenance": 2920,
+    "target": 2480,
+    "goal": "lose",
+    "macros": {
+     "protein": 190,
+     "fat": 86,
+     "carbs": 237
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 19,
+    "height": 190,
+    "weight": 95,
+    "activity": 1.55,
+    "goal": "keep"
+   },
+   "output": {
+    "bmr": 1882,
+    "maintenance": 2920,
+    "target": 2920,
+    "goal": "keep",
+    "macros": {
+     "protein": 152,
+     "fat": 86,
+     "carbs": 385
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 19,
+    "height": 190,
+    "weight": 95,
+    "activity": 1.55,
+    "goal": "gain"
+   },
+   "output": {
+    "bmr": 1882,
+    "maintenance": 2920,
+    "target": 3210,
+    "goal": "gain",
+    "macros": {
+     "protein": 171,
+     "fat": 86,
+     "carbs": 438
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 19,
+    "height": 190,
+    "weight": 95,
+    "activity": 1.9,
+    "goal": "lose"
+   },
+   "output": {
+    "bmr": 1882,
+    "maintenance": 3570,
+    "target": 3040,
+    "goal": "lose",
+    "macros": {
+     "protein": 190,
+     "fat": 86,
+     "carbs": 377
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 19,
+    "height": 190,
+    "weight": 95,
+    "activity": 1.9,
+    "goal": "keep"
+   },
+   "output": {
+    "bmr": 1882,
+    "maintenance": 3570,
+    "target": 3570,
+    "goal": "keep",
+    "macros": {
+     "protein": 152,
+     "fat": 86,
+     "carbs": 547
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 19,
+    "height": 190,
+    "weight": 95,
+    "activity": 1.9,
+    "goal": "gain"
+   },
+   "output": {
+    "bmr": 1882,
+    "maintenance": 3570,
+    "target": 3930,
+    "goal": "gain",
+    "macros": {
+     "protein": 171,
+     "fat": 86,
+     "carbs": 618
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 70,
+    "height": 155,
+    "weight": 48,
+    "activity": 1.2,
+    "goal": "lose"
+   },
+   "output": {
+    "bmr": 938,
+    "maintenance": 1130,
+    "target": 960,
+    "goal": "lose",
+    "macros": {
+     "protein": 96,
+     "fat": 43,
+     "carbs": 47
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 70,
+    "height": 155,
+    "weight": 48,
+    "activity": 1.2,
+    "goal": "keep"
+   },
+   "output": {
+    "bmr": 938,
+    "maintenance": 1130,
+    "target": 1130,
+    "goal": "keep",
+    "macros": {
+     "protein": 77,
+     "fat": 43,
+     "carbs": 109
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 70,
+    "height": 155,
+    "weight": 48,
+    "activity": 1.2,
+    "goal": "gain"
+   },
+   "output": {
+    "bmr": 938,
+    "maintenance": 1130,
+    "target": 1240,
+    "goal": "gain",
+    "macros": {
+     "protein": 86,
+     "fat": 43,
+     "carbs": 127
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 70,
+    "height": 155,
+    "weight": 48,
+    "activity": 1.55,
+    "goal": "lose"
+   },
+   "output": {
+    "bmr": 938,
+    "maintenance": 1450,
+    "target": 1240,
+    "goal": "lose",
+    "macros": {
+     "protein": 96,
+     "fat": 43,
+     "carbs": 117
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 70,
+    "height": 155,
+    "weight": 48,
+    "activity": 1.55,
+    "goal": "keep"
+   },
+   "output": {
+    "bmr": 938,
+    "maintenance": 1450,
+    "target": 1450,
+    "goal": "keep",
+    "macros": {
+     "protein": 77,
+     "fat": 43,
+     "carbs": 189
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 70,
+    "height": 155,
+    "weight": 48,
+    "activity": 1.55,
+    "goal": "gain"
+   },
+   "output": {
+    "bmr": 938,
+    "maintenance": 1450,
+    "target": 1600,
+    "goal": "gain",
+    "macros": {
+     "protein": 86,
+     "fat": 43,
+     "carbs": 217
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 70,
+    "height": 155,
+    "weight": 48,
+    "activity": 1.9,
+    "goal": "lose"
+   },
+   "output": {
+    "bmr": 938,
+    "maintenance": 1780,
+    "target": 1510,
+    "goal": "lose",
+    "macros": {
+     "protein": 96,
+     "fat": 43,
+     "carbs": 185
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 70,
+    "height": 155,
+    "weight": 48,
+    "activity": 1.9,
+    "goal": "keep"
+   },
+   "output": {
+    "bmr": 938,
+    "maintenance": 1780,
+    "target": 1780,
+    "goal": "keep",
+    "macros": {
+     "protein": 77,
+     "fat": 43,
+     "carbs": 271
+    }
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 70,
+    "height": 155,
+    "weight": 48,
+    "activity": 1.9,
+    "goal": "gain"
+   },
+   "output": {
+    "bmr": 938,
+    "maintenance": 1780,
+    "target": 1960,
+    "goal": "gain",
+    "macros": {
+     "protein": 86,
+     "fat": 43,
+     "carbs": 307
+    }
+   }
+  }
+ ],
+ "water": [
+  {
+   "input": {
+    "weight": 75,
+    "minutes": 45,
+    "hot": false
+   },
+   "output": {
+    "ml": 2800,
+    "liters": 2.8,
+    "glasses": 12
+   }
+  },
+  {
+   "input": {
+    "weight": 60,
+    "minutes": 0,
+    "hot": true
+   },
+   "output": {
+    "ml": 2300,
+    "liters": 2.3,
+    "glasses": 10
+   }
+  },
+  {
+   "input": {
+    "weight": 110,
+    "minutes": 120,
+    "hot": true
+   },
+   "output": {
+    "ml": 5200,
+    "liters": 5.2,
+    "glasses": 21
+   }
+  },
+  {
+   "input": {
+    "weight": 52.5,
+    "minutes": 30,
+    "hot": false
+   },
+   "output": {
+    "ml": 1950,
+    "liters": 2,
+    "glasses": 8
+   }
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../frontend/assets/css/styles.css">
+<style>
+ body{width:1200px;height:630px;overflow:hidden;margin:0;display:block;min-height:0}
+ .og{display:grid;grid-template-columns:1fr 520px;height:630px;padding:44px 64px 0 72px;gap:24px}
+ .og h1{font-size:54px;font-weight:800;margin:24px 0 18px}
+ .og h1 em{font-style:normal;color:var(--accent)}
+ .og p{font-size:22px;color:var(--text-2);max-width:26ch}
+ .og .brand{font-size:26px}
+ .og .tags{display:flex;gap:10px;margin-top:24px;flex-wrap:wrap}
+ .og .tags span{padding:10px 18px;border-radius:999px;border:1px solid var(--line);background:#fff;font-weight:700;color:var(--text-2);font-size:18px}
+ .og .brand{background:var(--brand);color:#fff;padding:10px 18px 10px 10px;border-radius:16px}
+ .og .map-figures{margin-top:-10px}
+ .og .bodymap{max-height:600px}
+</style></head><body>
+<div class="og">
+ <div>
+  <span class="brand"><img src="../frontend/assets/img/logo.svg" width="48" height="48"><span>WORK<b>HARD</b></span></span>
+  <h1>Нажмите на мышцу — <em>получите тренировку</em></h1>
+  <p>Интерактивная карта мышц, 56 упражнений с техникой, калькуляторы и журнал тренировок.</p>
+  <div class="tags"><span>JavaScript</span><span>FastAPI</span><span>SQLite</span><span>SVG</span></div>
+ </div>
+ <div id="m"></div>
+</div>
+<script src="../frontend/assets/js/data.js"></script>
+<script src="../frontend/assets/js/bodymap-data.js"></script>
+<script src="../frontend/assets/js/bodymap.js"></script>
+<script>
+document.getElementById('m').innerHTML = BodyMap.pair({sex:'male', primary:['chest','abdominals','lats','glutes'], secondary:['shoulders','triceps','quads','hamstrings'], captions:false});
+</script></body></html>

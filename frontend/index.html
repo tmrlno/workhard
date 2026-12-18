@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WorkHard — интерактивная карта мышц и упражнения</title>
+  <meta name="description" content="Выберите мышцу на интерактивной карте тела и получите упражнения с техникой выполнения. Калькуляторы калорий, воды и ИМТ, план тренировки и журнал.">
+  <meta name="theme-color" content="#263a70">
+
+  <!-- Open Graph / LinkedIn preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="WorkHard">
+  <meta property="og:title" content="WorkHard — интерактивная карта мышц">
+  <meta property="og:description" content="Кликните по мышце — получите упражнения с техникой. Калькуляторы калорий, воды и ИМТ, конструктор тренировки.">
+  <meta property="og:image" content="assets/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Unbounded:wght@500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#app">К содержимому</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#/" aria-label="WorkHard — на главную">
+        <img src="assets/img/logo.svg" alt="" width="34" height="34">
+        <span>WORK<b>HARD</b></span>
+      </a>
+      <button class="nav-toggle" aria-label="Меню" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span>
+      </button>
+      <nav id="site-nav" class="site-nav">
+        <a href="#/" data-nav="home">Карта мышц</a>
+        <a href="#/exercises" data-nav="exercises">Упражнения</a>
+        <a href="#/tools/calories" data-nav="tools">Калькуляторы</a>
+        <a href="#/workout" data-nav="workout">Тренировка <span class="badge" id="workout-count" hidden>0</span></a>
+        <a href="#/account" data-nav="account" class="nav-account" id="nav-account">Войти</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="app" tabindex="-1"></main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="#/"><img src="assets/img/logo.svg" alt="" width="28" height="28"><span>WORK<b>HARD</b></span></a>
+        <p>Карта мышц, упражнения и калькуляторы для тех, кто тренируется осознанно.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Разделы</h4>
+        <a href="#/">Карта мышц</a>
+        <a href="#/exercises">Упражнения</a>
+        <a href="#/tools/calories">Калькуляторы</a>
+        <a href="#/workout">Моя тренировка</a>
+      </div>
+      <div class="footer-col">
+        <h4>Соцсети</h4>
+        <a href="https://www.instagram.com/workhard_kz/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.youtube.com/channel/UCTC3XPvGqNqNwwMYfFsxu4A" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://t.me/+fa4uq6dRePdkZWMy" target="_blank" rel="noopener">Telegram</a>
+      </div>
+      <div class="footer-col">
+        <h4>Статус</h4>
+        <p class="api-status" id="api-status"><i></i><span>Проверка сервера…</span></p>
+        <p class="muted small">Материалы носят справочный характер и не заменяют консультацию врача или тренера.</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">© <span id="year"></span> WorkHard</div>
+  </footer>
+
+  <div class="tooltip" id="tooltip" role="status" hidden></div>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/bodymap-data.js"></script>
+  <script src="assets/js/bodymap.js"></script>
+  <script src="assets/js/calc.js"></script>
+  <script src="assets/js/store.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

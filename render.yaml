@@ -1,0 +1,12 @@
+# One-click deploy on Render (free plan): New → Blueprint → select this repo.
+services:
+  - type: web
+    name: workhard
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: WH_SECRET_KEY
+        generateValue: true
+      - key: WH_DB_PATH
+        value: /tmp/workhard.db   # free plan has no persistent disk; attach one for production
